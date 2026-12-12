@@ -152,17 +152,17 @@ keywords: "jojo lu,concept art,design,vis dev,banditjoj,artist,art"
 
 # Personalize the colours in your website. Colour values can be any valid CSS colour
 
-page-col: "#a19f9b"
-text-col: "#e9e5de"
-link-col: "#e9e5de"
+page-col: "#e7e8e4"
+text-col: "#1b4a7d"
+link-col: "#1b4a7d"
 hover-col: "#ebb10b"
-navbar-col: "#498490"
-navbar-text-col: "#e9e5de"
+navbar-col: "#e7e8e4"
+navbar-text-col: "#1b4a7d"
 navbar-border-col: "#22222200"
-footer-col: "#a19f9b"
-footer-text-col: "#e9e5de"
-footer-link-col: "#498490"
-footer-hover-col: "#498490"
+footer-col: "#e7e8e4"
+footer-text-col: "#1b4a7d"
+footer-link-col: "#1b4a7d"
+footer-hover-col: "#ebb10b"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
 # instead of colour
