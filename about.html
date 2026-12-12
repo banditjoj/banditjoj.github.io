@@ -25,24 +25,21 @@ layout: page
     text-decoration: none;
   }
   a.email:hover {
-    color: #eee;
+    color: #1b4a7d;
   }
   .intro {
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 50px;
     max-width: 1200px;
     margin: 40px auto 0;
-    background: var(--navbar-col);
     padding: 40px;
-    border-radius: 20px;
-    color: #eee;
+    color: var(--text-col);
   }
   .intro img {
-    width: 250px;
-    height: 250px;
-    border-radius: 10px;
-    object-fit: cover;
+    width: 420px;
+    max-width: 40%;
+    height: auto;
   }
   .intro h1 {
     font-size: 60px;
@@ -67,6 +64,25 @@ layout: page
     margin-bottom: 8px;
     color: #222;
   }
+  .cv {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+  .cv h2 {
+    color: #ebb10b;
+    font-size: 48px;
+    font-weight: 900;
+    margin: 60px 0 30px;
+  }
+  .cv p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 20px;
+  }
+  .cv strong {
+    display: block;
+  }
   @media (max-width: 768px) {
   .intro {
     flex-direction: column;
@@ -74,8 +90,8 @@ layout: page
     text-align: center;
   }
   .intro img {
-    width: 180px;
-    height: 250px;
+    width: 260px;
+    max-width: 100%;
   }
   .intro h1 {
     font-size: 36px;
@@ -87,15 +103,16 @@ layout: page
   .intro .contact {
     font-size: 20px;
   }
-}
-  @media (max-width: 960px) {
-    .container {
-      flex-direction: column;
-    }
-    .pdf-column iframe {
-      min-height: 500px;
-    }
+  .cv {
+    padding: 0 20px;
   }
+  .cv h2 {
+    font-size: 30px;
+  }
+  .cv p {
+    font-size: 16px;
+  }
+}
 
   </style>
 
@@ -114,13 +131,58 @@ layout: page
     </p>
   </div>
 </div>
-    
-<!-- PDF Section -->
-<div style="max-width: 1200px; margin: 0 auto; padding: 1rem 0;">
-  <div style="border-radius: 12px; overflow: hidden;">
-    <iframe src="https://docs.google.com/gview?url=https://banditjoj.com/assets/img/JoJoLu_Resume.pdf&embedded=true" 
-            style="width: 100%; height: 1000px; border: none; border-radius: 12px;" 
-            frameborder="0">
-    </iframe>
-  </div>
+
+<div class="cv">
+  <h2>WORK</h2>
+  
+  <p><strong>Lore Olympus</strong>
+  Background Designer | Titmouse, Inc. | <em>May 2026 - present</em></p>
+
+  <p><strong>Avatar: Seven Havens</strong>
+  Vis Dev Artist | Nickelodeon | <em>May 2026 - Oct 2026</em></p>
+
+  <p><strong>Secret Level</strong>
+  Visual Development Artist | Blur | <em>Jan 2026 - May 2026</em></p>
+
+  <p><strong>Cyberpunk: Night City Stories</strong>
+  Background Artist | Company G | <em>Sep 2025 - Nov 2025</em></p>
+
+  <p><strong>The Mighty Nein</strong>
+  Background Designer | Titmouse, Inc. | <em>Mar 2024 - Mar 2025</em></p>
+
+  <p><strong>Iyanu: Child of Wonder</strong>
+  Background Painter | Lionforge Entertainment | <em>Feb 2024 - Mar 2024</em></p>
+
+  <p><strong>Music Video</strong>
+  Visual Development Artist | Passion Pictures | <em>Mar 2023</em></p>
+
+  <p><strong>HoloLens, IVAS, AltspaceVR, Microsoft Mesh, and Microsoft Teams Avatars</strong>
+  Concept Artist | Microsoft | <em>Sep 2020 - Jan 2023</em></p>
+
+  <p><strong>Feature Film</strong>
+  Visual Development Artist | DNEG | <em>Jun 2020 - Sep 2020</em></p>
+
+  <p><strong>Archer: Danger Phone</strong>
+  Concept Artist | Disruptor Beam | <em>Mar 2019 - Aug 2020</em></p>
+
+  <p><strong>Furby Connect</strong>
+  Concept Artist | Hasbro | <em>Jan 2016 - Nov 2016</em></p>
+
+  <p><strong>Furby Boom! Crystal and Furbacca</strong>
+  Toy Design Co-op | Hasbro | <em>Jan 2014 - Aug 2014</em></p>
+
+  <h2>EXHIBITIONS & PUBLICATIONS</h2>
+
+  <p><strong>A Spring Exhibition</strong>
+  WYND Coffee & Art Gallery | <em>Apr 2024</em></p>
+  
+  <p><strong>Good Times with Food</strong>
+  Chunky Gallery | <em>Jun 2024</em></p>
+  
+  <p><strong>"GG" Good Game</strong>
+  Chunky Gallery | <em>Aug 2023</em></p>
+  
+  <p><strong><i>A Guide to Digital Painting in Procreate: Landscapes & Plein Air</i></strong>
+  3dtotal | <em>Jun 2023</em></p>
+
 </div>
