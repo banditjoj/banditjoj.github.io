@@ -579,7 +579,7 @@ img {
 }
 
 .navbar-custom {
-  background-color: var(--navbar-col);
+  background-color: transparent;
   border-bottom: 1px solid var(--navbar-border-col);
   font-family: var(--header-font);
   {% if site.navbar-img %}
@@ -616,7 +616,13 @@ img {
   line-height: 1.0;
   padding-top: 0rem;
   padding-bottom: 0.5rem;
-  font-size: 2.25rem;
+  font-size: 3rem;
+}
+
+@media (max-width: 768px) {
+  .navbar-custom .navbar-brand {
+    font-size: 2.5rem;
+  }
 }
 
 .navbar-custom .navbar-brand-logo {
@@ -659,6 +665,10 @@ img {
 .navbar-custom .navbar-nav .nav-link {
   font-weight: 800;
   color: var(--navbar-text-col);
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 400;
 }
 
 .navbar-toggler {
@@ -775,7 +785,7 @@ img {
   }
 
   .navbar-custom .dropdown-menu {
-    background-color: #2c2c2c !important;
+    background-color: var(--navbar-col) !important;
     border: none;
   }
 
