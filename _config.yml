@@ -21,6 +21,7 @@ description: "JoJo Lu is a concept and vis dev artist with a broad creative tool
 ###############################################
 
 navbar-links:
+  GALLERY: "index"
   VIS DEV:
     - AQO: "aqo"
     - Life of Bunny Bun: "bunnybun"
