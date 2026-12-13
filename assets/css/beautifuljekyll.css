@@ -3,6 +3,7 @@ layout: null
 ---
 
 @import url("pygment_highlights.css");
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
 
 @font-face {
   font-family: 'Glyphter';
@@ -26,8 +27,8 @@ layout: null
   --footer-hover-col: {{ site.footer-hover-col | default: "#777777" }};
 
   /* common CSS variables */
-  --body-font: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --header-font: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --body-font: 'Figtree', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --header-font: 'Young Serif', Georgia, serif;
   --mid-col: #808080;
 }
 
@@ -476,7 +477,8 @@ p {
 }
 h1,h2,h3,h4,h5,h6 {
   font-family: var(--header-font);
-  font-weight: 800;
+  font-weight: 400;
+  font-synthesis: none;
   line-height: 1.1;
 }
 h1 {
