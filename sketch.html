@@ -18,6 +18,37 @@ layout: page
 <meta name="twitter:description" content="JoJo Lu is a concept and vis dev artist with a broad creative toolkit from pencil stubs to Blender (and Ctrl+Z in between). They love harnessing the magic of visual storytelling to express what words cannot. Driven by a mix of curiosity and play, they are always experimenting with new techniques to keep levelling up their craft." />
 <meta name="twitter:image" content="https://banditjoj.com/assets/img/sketchbook/dr.jpg" />
 
+<style>
+  .masonry {
+    columns: 3;
+    column-gap: 16px;
+  }
+
+  .masonry a {
+    display: block;
+    break-inside: avoid;
+    margin-bottom: 16px;
+    cursor: zoom-in;
+  }
+
+  .masonry img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  /* stops the theme's anchor spacer from pushing the first column down */
+  .masonry:target::before {
+    display: none;
+  }
+
+  @media (max-width: 760px) {
+    .masonry {
+      columns: 1;
+    }
+  }
+</style>
+
 <div id="gallery-1" class="gallery" style="--gallery-height: 540px;">
   <a href="#img1"><img src="https://banditjoj.com/assets/img/sketchbook/bearstill.jpg"></a>
   <a href="#img2"><img src="https://banditjoj.com/assets/img/sketchbook/pumpkin1.jpg"></a>
@@ -77,7 +108,7 @@ layout: page
   <a href="#img34"><img src="https://banditjoj.com/assets/img/sketchbook/train.jpg"></a>
 </div>
 
-<div id="gallery-8" class="gallery" style="--gallery-height: 500px;">
+<div id="gallery-8" class="masonry">
   <a href="#img35"><img src="https://banditjoj.com/assets/img/sketchbook/kiki1.jpg"></a>
   <a href="#img36"><img src="https://banditjoj.com/assets/img/sketchbook/kiki2.jpg"></a>
   <a href="#img37"><img src="https://banditjoj.com/assets/img/sketchbook/kiki3.jpg"></a>
