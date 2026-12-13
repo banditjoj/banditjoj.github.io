@@ -905,6 +905,23 @@ img {
   transition: background-color 0.5s ease, padding 0.5s ease;
 }
 
+/* Site-wide nav gradient fade */
+.navbar-custom {
+  border-bottom: none;
+}
+
+.navbar-custom::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(100% + 60px);
+  background: linear-gradient(to bottom, #e7e8e4 0%, rgba(231, 232, 228, 0.85) 50%, rgba(231, 232, 228, 0) 100%);
+  z-index: -1;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
 
 /* --- Footer --- */
 
