@@ -20,6 +20,9 @@ layout: page
 
 
 <style>
+  :root {
+    --photo-col: min(420px, 30vw);
+  }
   a.email {
     color: #ebb10b;
     text-decoration: none;
@@ -37,8 +40,8 @@ layout: page
     color: var(--text-col);
   }
   .intro img {
-    width: 420px;
-    max-width: 40%;
+    width: var(--photo-col);
+    flex-shrink: 0;
     height: auto;
   }
   .intro h1 {
@@ -67,7 +70,7 @@ layout: page
   .cv {
     max-width: 1500px;
     margin: 0 auto;
-    padding: 0 40px;
+    padding: 0 40px 0 calc(40px + var(--photo-col) + 50px);
   }
   .cv h2 {
     color: #ebb10b;
