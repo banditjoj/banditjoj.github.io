@@ -31,13 +31,13 @@ layout: null
   --mid-col: #808080;
 }
 
-.char-red { color: #e8514c !important; }    /* A */
-.char-orange { color: #ff9633 !important; } /* B */
-.char-yellow { color: #ffd833 !important; } /* C */
-.char-green { color: #9ee816 !important; }  /* d */
-.char-blue { color: #2be4dc !important; }   /* e */
-.char-indigo { color: #6fc8f7 !important; } /* F */
-.char-violet { color: #e1adff !important; } /* G */
+.char-red { color: #8b280c !important; }    /* A */
+.char-orange { color: #1b4a7d !important; } /* B */
+.char-yellow { color: #1b4a7d !important; } /* C */
+.char-green { color: #1b4a7d !important; }  /* d */
+.char-blue { color: #1b4a7d !important; }   /* e */
+.char-indigo { color: #1b4a7d !important; } /* F */
+.char-violet { color: #1b4a7d !important; } /* G */
 
 /* --- General --- */
 .custom-width {
