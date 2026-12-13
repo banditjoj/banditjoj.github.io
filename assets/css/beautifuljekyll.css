@@ -583,7 +583,7 @@ img {
 .navbar-custom {
   background-color: transparent;
   border-bottom: 1px solid var(--navbar-border-col);
-  font-family: var(--header-font);
+  font-family: var(--body-font);
   {% if site.navbar-img %}
     background-image: url({{ site.navbar-img | relative_url }});
     background-attachment: fixed;
