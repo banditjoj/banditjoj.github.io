@@ -33,7 +33,8 @@ navbar-links:
     - Password (2020 - 2026*): "password"
     
   ILLUST: "illust"
-  SKETCH: "sketch"
+  HEAVYPAINT: "heavypaint"
+  TRAD: "traditional"
   /:
   ABOUT: "about"
   EJOLU@LIVE.COM: "mailto:ejolu@live.com"
