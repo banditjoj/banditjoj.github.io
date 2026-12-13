@@ -919,8 +919,15 @@ img {
   top: 0;
   left: 0;
   right: 0;
-  height: calc(30% + 0px);
-  background: linear-gradient(to bottom, #e7e8e4 0%, rgba(231, 232, 228, 0.85) 20%, rgba(231, 232, 228, 0) 40%);
+  height: calc((100% + 60px) / 3);
+  background: linear-gradient(
+    to bottom,
+    rgba(231, 232, 228, 0.4) 0%,
+    rgba(231, 232, 228, 0.28) 30%,
+    rgba(231, 232, 228, 0.14) 60%,
+    rgba(231, 232, 228, 0.04) 85%,
+    rgba(231, 232, 228, 0) 100%
+  );
   z-index: -1;
   pointer-events: none;
   transition: opacity 0.3s ease;
