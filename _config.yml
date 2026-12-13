@@ -34,7 +34,7 @@ navbar-links:
     
   ILLUST: "illust"
   HEAVYPAINT: "heavypaint"
-  TRAD: "traditional"
+  TRADITIONAL: "traditional"
   /:
   ABOUT: "about"
   EJOLU@LIVE.COM: "mailto:ejolu@live.com"
