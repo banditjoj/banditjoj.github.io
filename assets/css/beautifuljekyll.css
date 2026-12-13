@@ -696,12 +696,11 @@ img {
     padding-right: 1.75rem;
   }
 
-  @media (min-width: 1200px) {
   .navbar-custom .navbar-brand {
     position: relative;
     top: 1rem;
   }
-}
+  
   .navbar-custom .navbar-brand-logo {
     padding-top: 0;
     padding-bottom: 0;
